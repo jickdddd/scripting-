@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    { "slug": "usefull-widget", "path": "UsefullWidget", "tags": ["widget", "weather", "calendar"] },
+    { "slug": "agenda-widget", "path": "AgendaWidget", "tags": ["widget", "calendar", "reminders"] }
+  ]
+}
